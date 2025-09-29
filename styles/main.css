@@ -1,0 +1,12 @@
+html,
+body {
+  background-color: black;
+  padding: 0px;
+}
+
+#canvas {
+  display: block;
+  margin: auto;
+  background-color: gray;
+  margin-top: 64px
+}
